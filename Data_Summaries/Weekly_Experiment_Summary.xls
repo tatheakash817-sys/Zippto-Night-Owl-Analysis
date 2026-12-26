@@ -1,0 +1,17 @@
+experiment_week,experiment_group,assigned_customers,orders_per_customer,contribution_per_customer
+1,control,20902,0.51,40.06
+1,free_delivery,21098,0.54,38.07
+2,control,20902,0.51,40.52
+2,free_delivery,21098,0.53,37.9
+3,control,20902,0.52,40.22
+3,free_delivery,21098,0.53,38.16
+4,control,20902,0.51,39.36
+4,free_delivery,21098,0.52,38.32
+5,control,20902,0.5,38.78
+5,free_delivery,21098,0.52,37.81
+6,control,20902,0.51,40.06
+6,free_delivery,21098,0.52,37.89
+7,control,20902,0.5,39.42
+7,free_delivery,21098,0.52,38.45
+8,control,20902,0.51,39.83
+8,free_delivery,21098,0.51,37.47
